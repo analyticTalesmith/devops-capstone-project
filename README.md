@@ -7,6 +7,7 @@ This repository contains the starter code for the project in [**IBM-CD0285EN-Ski
 
 ## Overview
 **Project Name:** devops-capstone-project
+
 **Description:** A repo for the IBM DevOps course capstone project, demonstrating tech and concepts learned throughout the course to build and deliver a fully functional Customer Accounts microservice.
 
 ## Usage
